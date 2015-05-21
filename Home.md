@@ -1,5 +1,3 @@
-# Welcome to TotomInc Wiki!
-
 **Welcome to the home page of my Wiki. There will be a wiki for each of my projects.**
 
 * **[Blackmarket wiki](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket)** : [game link](http://totominc.github.io/blackmarket/)
