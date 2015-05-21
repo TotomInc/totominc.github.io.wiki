@@ -1,5 +1,7 @@
-# Welcome to the wiki!
+# Welcome to TotomInc Wiki!
 
-* **[Blackmarket wiki](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket-wiki)**
-* **Idle-Quester wiki (soon!)**
+**Welcome to the home page of my Wiki. There will be a wiki for each of my projects.**
+
+* **[Blackmarket wiki](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket-wiki)** : [game link](http://totominc.github.io/blackmarket/)
+* **Idle-Quester wiki (soon!)** : [game link](http://totomnic.github.io/idle-quester/)
 * **Incremental-RPG wiki (soon!)**
