@@ -6,6 +6,7 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 * [How to play](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#how-to-play)
 * [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#game-formulas)
 * [Some stats](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#some-stats)
+* [Donation](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#donation)
 
 ## Story
 
@@ -15,7 +16,7 @@ The game is now published on Kongregate, and many players comes from this websit
 
 ## How to play
 
-Welcome to Blackmarket, to start earning some cash, you need to click on the shoot button. You earn some money ($) when clicking the "SHOOT" button. After gathering some cash, you can buy upgrades to improve your shoot ability: these ugrades helps you earning more money per shoot, shooting faster, etc.
+Welcome to Blackmarket, to start earning some cash, you need to click on the shoot button. You earn some money ($) when clicking the "SHOOT" button. After gathering some cash, you can buy upgrades to improve your shoot ability: these upgrades helps you earning more money per shoot, shooting faster, etc.
 
 After getting a several amount of money, you can start producing drugs.
 
@@ -33,6 +34,10 @@ Your prestige-rank give you a prestige-multiplier which affect the drug reward. 
 
 ## Game formulas
 
+* When you buy a build or a dealer, it has an inflation price. This means the build/dealer price will increase in function of the number of build/dealer owned and his inflation. For builds : `1.60, 1.50, 1.40, 1.30`. For dealers : `1.30, 1.25, 1.20, 1.15`.
+
+* The formula for experience is based on total money earned. Currently, the formula is : `Math.floor(35 * Math.sqrt(totalMoney/1e7)) - (experienceSpent);`
+
 ## Some stats
 
 Blackmarket in numbers :
@@ -41,3 +46,9 @@ Blackmarket in numbers :
 * On these 110,000 unique players : 33% from United States, 8% from Poland and 5% from Germany.
 * 5,000 active players checking the game everyday.
 * The game has traveled 50 versions (including prototype, alpha, beta and release)!
+
+## Donation
+
+If you feel like very generous, you can donate me at TotomInc PayPal account : `totom7700@gmail.com`.
+
+Thanks for everyone who have already donated for the game, and thanks for playing Blackmarket!
