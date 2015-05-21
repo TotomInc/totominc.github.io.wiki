@@ -1,4 +1,4 @@
-Blackmarket is a browser incremental-game developed by TotomInc and GitHub community members since 2014. This game is about creating your own business by producing and selling multiple types of drugs and killing other gangs members (shooting).
+Blackmarket is a browser incremental-game developed by TotomInc and GitHub community members (Latteralus is a main contributor) since 2014. This game is about creating your own business by producing and selling multiple types of drugs and killing other gangs members (shooting).
 
 ### Summary
 
