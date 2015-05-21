@@ -10,3 +10,6 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 
 The first development build of Blackmarket has been posted by TotomInc on GitHub the 1st of December in 2014. This first version knew a little success thanks to his friends, despite the fact that it was only a development skills test. After a few months, the beta version of Blackmarket is released. After getting feedback about this beta version, I started to make the official release of the game, the version 1.00.
 
+## How to play
+
+## Game mechanics
