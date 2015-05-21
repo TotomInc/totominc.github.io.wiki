@@ -34,3 +34,10 @@ Your prestige-rank give you a prestige-multiplier which affect the drug reward. 
 ## Game formulas
 
 ## Some stats
+
+Blackmarket in numbers :
+
+* More than 110,000 unique players who have played at least 1 time the game.
+* On these 110,000 unique players : 33% from United States, 8% from Poland and 5% from Germany.
+* 5,000 active players checking the game everyday.
+* The game has traveled 50 versions (including prototype, alpha, beta and release)!
