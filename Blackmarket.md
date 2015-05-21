@@ -27,6 +27,10 @@ There are 3 types of drugs in Blackmarket :
 
 You can buy some builds of the specified drug to start earn some drug. But now, you have to sell this drug, you have to hire some dealers!
 
+Prestige is earned in function of your total money, the prestige experience in Blackmarket. Your number of total money determine your number of experience. But to gain this experience, you have to soft-reset, this means you will restart everything from the beginning but with your experience. This allows you to progress faster.
+
+Your prestige-rank give you a prestige-multiplier which affect the drug reward. Your prestige-rank is determined by your number of experience, you can see the ranks available in the "Ranks" section.
+
 ## Game formulas
 
 ## Some stats
