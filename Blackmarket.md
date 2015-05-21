@@ -9,13 +9,13 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 
 ## Story
 
-The first development build of Blackmarket has been posted by TotomInc on GitHub the 1st of December in 2014. This first version knew a little success thanks to his friends, despite the fact that it was only a development skills test. After a few months, the beta version of Blackmarket is released. After getting feedback about this beta version, I started to make the official release of the game, the version 1.00.
+The first development build of Blackmarket has been posted by TotomInc on GitHub the 1st of December in 2014. This first version knew a little success thanks to his friends, despite the fact that it was only a development skills test. After a few months, the beta version of Blackmarket is released. After getting feedback about this beta version, TotomInc started to make the official release of the game, the version 1.00.
 
-The game is published on Kongregate, many players of Blackmarket come from this website.
+The game is now published on Kongregate, and many players comes from this website.
 
 ## How to play
 
-Welcome to Blackmarket, to start earning some cash, you need to click on the shoot button. You earn some $$$ when clicking shoot, you can buy upgrades to improve your shoot : earn more $/shoot, shoot is faster, etc.
+Welcome to Blackmarket, to start earning some cash, you need to click on the shoot button. You earn some money ($) when clicking the "SHOOT" button. After gathering some cash, you can buy upgrades to improve your shoot ability: these ugrades helps you earning more money per shoot, shooting faster, etc.
 
 After getting a several amount of money, you can start producing drugs.
 
