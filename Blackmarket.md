@@ -11,7 +11,9 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 
 * [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#game-formulas)
 
-* [Some stats](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#some-stats)
+* [Main contributors](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#main-contributors)
+
+* [Stats](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#stats)
 
 * [Donation](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#donation)
 
@@ -49,7 +51,12 @@ Your prestige-rank give you a prestige-multiplier which affect the drug reward. 
 
 * The formula for experience is based on total money earned. Currently, the formula is : `Math.floor(35 * Math.sqrt(totalMoney/1e7)) - (experienceSpent);`
 
-## Some stats
+## Main contrubutors
+
+* Latteralus (Code)
+* Sad/shycoder (Wiki, Code)
+
+## Stats
 
 Blackmarket in numbers :
 
