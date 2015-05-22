@@ -4,6 +4,8 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 
 * [Story](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#story)
 * [How to play](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#how-to-play)
+1. [Basic Gameplay](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#basic-gameplay)
+2. [Prestige](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#prestige)
 * [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#game-formulas)
 * [Some stats](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#some-stats)
 * [Donation](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#donation)
@@ -16,9 +18,11 @@ The game is now published on Kongregate, and many players comes from this websit
 
 ## How to play
 
+### Basic gameplay
+
 Welcome to Blackmarket, to start earning some cash, you need to click on the shoot button. You earn some money ($) when clicking the "SHOOT" button. After gathering some cash, you can buy upgrades to improve your shoot ability: these upgrades helps you earning more money per shoot, shooting faster, etc.
 
-After getting a several amount of money, you can start producing drugs.
+After getting a several amount of money, you can start producing and selling drugs.
 
 There are 3 types of drugs in Blackmarket : 
 
@@ -26,7 +30,9 @@ There are 3 types of drugs in Blackmarket :
 * Meth
 * Cocaine
 
-You can buy some builds of the specified drug to start earn some drug. But now, you have to sell this drug, you have to hire some dealers!
+You can buy builds of the specified drug to start producing this drug. After buying a build, you have to sell the drug you're producing, you have to hire some dealers! There is 3 types of dealers per type of drug, each selling their own amount of drug.
+
+### Prestige
 
 Prestige is earned in function of your total money, the prestige experience in Blackmarket. Your number of total money determine your number of experience. But to gain this experience, you have to soft-reset, this means you will restart everything from the beginning but with your experience. This allows you to progress faster.
 
