@@ -16,6 +16,8 @@ Your speed (boots speed) impacts how quickly you will complete 'speed quests'.
 
 You can craft items by spending gold and player levels on them, to craft better pieces of equipment, to help you to reach an higher level.
 
+Gems are randomly gained when finishing a quest. Theses gems can be used to purchase specials items/powerups.
+
 ## Prestige
 
 In Idle-Quester, the prestige system is very important. Like in many other incremental-games, it will reset your game, but with a multiplier.
