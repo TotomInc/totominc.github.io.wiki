@@ -3,11 +3,16 @@ Blackmarket is a browser incremental-game developed by TotomInc and GitHub commu
 ### Summary
 
 * [Story](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#story)
+
 * [How to play](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#how-to-play)
-1. [Basic Gameplay](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#basic-gameplay)
-2. [Prestige](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#prestige)
+
+    1. [Basic gameplay](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#basic-gameplay)
+    2. [Prestige](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#prestige)
+
 * [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#game-formulas)
+
 * [Some stats](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#some-stats)
+
 * [Donation](https://github.com/TotomInc/totominc.github.io/wiki/Blackmarket#donation)
 
 ## Story
