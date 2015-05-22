@@ -51,7 +51,7 @@ Your prestige-rank give you a prestige-multiplier which affect the drug reward. 
 
 * The formula for experience is based on total money earned. Currently, the formula is : `Math.floor(35 * Math.sqrt(totalMoney/1e7)) - (experienceSpent);`
 
-## Main contrubutors
+## Main contributors
 
 * Latteralus (Code)
 * Sad/shycoder (Wiki, Code)
