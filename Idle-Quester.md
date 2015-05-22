@@ -4,8 +4,7 @@ Idle-Quester is a browser incremental-game, developed by TotomInc, a few months 
 
 1. [How to play](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#how-to-play)
 2. [Prestige](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#prestige)
-3. [Game mechanics](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-mechanics)
-4. [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-formulas)
+3. [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-formulas)
 
 ## How to play
 
@@ -15,7 +14,7 @@ Your attack (sword damage) impacts how quickly you will complete 'attack quests'
 
 Your speed (boots speed) impacts how quickly you will complete 'speed quests'.
 
-You can craft items by spending gold and player levels on them, to craft better pieces of equipment, to help yuo to reach an higher level.
+You can craft items by spending gold and player levels on them, to craft better pieces of equipment, to help you to reach an higher level.
 
 ## Prestige
 
@@ -23,6 +22,9 @@ In Idle-Quester, the prestige system is very important. Like in many other incre
 
 Here, prestige cost levels, and when going a prestige, you will lose all your gold, levels and equipment. We recommend to you to prestige as soon as possible.
 
-## Game mechanics
-
 ## Game formulas
+
+* Player experience and quest experience : `Math.floor(100 * Math.pow(1.25, PlayerLevel));`
+* Quest gold reward : `Math.floor((85 * Math.pow(1.15, PlayerLevel)) * random) * PlayerPrestigeMultiplier;`
+
+These formulas are not definitive, and can change.
