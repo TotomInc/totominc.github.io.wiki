@@ -3,16 +3,25 @@ Idle-Quester is a browser incremental-game, developed by TotomInc, a few months 
 ## Summary
 
 1. [How to play](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#how-to-play)
-2. [Game mechanics](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-mechanics)
-3. [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-formulas)
+2. [Prestige](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#prestige)
+3. [Game mechanics](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-mechanics)
+4. [Game formulas](https://github.com/TotomInc/totominc.github.io/wiki/Idle-Quester#game-formulas)
 
 ## How to play
 
-In Idle-Quester, your main challenge is to reach the higher level you can. There are quests, 2 types of quests are in the game : attack quests and speed quests. Your player got an equipment : a sword, a pair of boots and an amulet.
+In Idle-Quester, your main challenge is to reach the higher player level you can. There are quests, 2 types of quests are in the game : attack quests and speed quests. Your player got an equipment : a sword, a pair of boots and an amulet. Your quest XP needed is determined by your player level.
 
 Your attack (sword damage) impacts how quickly you will complete 'attack quests'.
 
 Your speed (boots speed) impacts how quickly you will complete 'speed quests'.
+
+You can craft items by spending gold and player levels on them, to craft better pieces of equipment, to help yuo to reach an higher level.
+
+## Prestige
+
+In Idle-Quester, the prestige system is very important. Like in many other incremental-games, it will reset your game, but with a multiplier.
+
+Here, prestige cost levels, and when going a prestige, you will lose all your gold, levels and equipment. We recommend to you to prestige as soon as possible.
 
 ## Game mechanics
 
